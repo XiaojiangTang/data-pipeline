@@ -1,0 +1,4 @@
+{
+    "remote.SSH.keepAlive": true,
+    "remote.SSH.autoServerKeepAlive": true
+}

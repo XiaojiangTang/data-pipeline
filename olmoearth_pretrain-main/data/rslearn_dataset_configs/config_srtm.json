@@ -1,0 +1,23 @@
+{
+  "layers": {
+    "srtm": {
+      "band_sets": [
+        {
+          "bands": [
+            "srtm"
+          ],
+          "dtype": "int32"
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.earthdata_srtm.SRTM",
+        "local_path": "/mnt/si0240291k62/nas_wangxiao_000127/jpl/olmoearth_pretrain/h5_generate_test/srtm_test/hgt_data/",
+        "init_args": {
+          "cache_dir": "cache/planetary_computer"
+        }
+      },
+      "resampling_method": "nearest",
+      "type": "raster"
+    }
+  }
+}

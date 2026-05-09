@@ -1,0 +1,409 @@
+{
+  "layers": {
+    "sar": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "query_config": {
+          "max_matches": 12,
+          "period_duration": "30d",
+          "space_mode": "PER_PERIOD_MOSAIC"
+        }
+      },
+      "type": "raster"
+    },
+
+    "sar_mo01": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-180d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo02": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-150d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo03": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-120d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo04": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-90d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo05": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-60d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo06": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "-30d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo07": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "0d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo08": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "30d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo09": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "60d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo10": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "90d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo11": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "120d"
+      },
+      "type": "raster"
+    },
+
+    "sar_mo12": {
+      "alias": "sar",
+      "band_sets": [
+        {
+          "bands": ["hh", "hv"],
+          "dtype": "float32",
+          "nodata_vals": [
+            -255,
+            -255
+          ],
+          "zoom_offset": 0
+        }
+      ],
+      "data_source": {
+        "name": "rslearn.data_sources.local_files_ex.LocalFilesEx",
+        "src_dir": "/mnt_llm_A100_V1/googlemap_dataset/shuijingweitu_c40/Zhejiang/zhejiang-wholeimage/L20",
+        "band_names_alias": ["hh", "hv"],
+        "fn_template": "{slot1}_{slot2}_{slot3}_{slot4}_{slot5}_{slot6}_{time}_{slot8}_{slot9}_{slot10}.tif",
+        "time_key": "time",
+        "time_fmt": "%Y%m%d",
+        "default_time_range": {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "time_fmt": "%Y-%m-%d"
+        },
+        "duration": "30d",
+        "time_offset": "150d"
+      },
+      "type": "raster"
+    }
+  }
+}

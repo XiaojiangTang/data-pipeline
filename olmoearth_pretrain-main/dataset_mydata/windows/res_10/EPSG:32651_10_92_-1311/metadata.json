@@ -1,0 +1,1 @@
+{"group": "res_10", "name": "EPSG:32651_10_92_-1311", "projection": {"crs": "EPSG:32651", "x_resolution": 10, "y_resolution": -10}, "bounds": [23552, -335616, 23808, -335360], "time_range": ["2021-04-24T00:00:00+00:00", "2021-05-08T00:00:00+00:00"], "options": {}}
